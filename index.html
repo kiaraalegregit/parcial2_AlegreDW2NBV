@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TP2 - One Page Fitness Musculación - Kiara Quimey Alegre Alvarado- DW2NBV</title>
+
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+        crossorigin="anonymous">
+        <link   rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"/>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+<header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark" data-bs-theme="dark">
+        <div class="container">
+           
+        <a class="navbar-brand d-flex align-items-center" href="#inicio">
+    <img src="img/logo-musclefit.svg" alt="MuscleFit" height="36" class="me-2">
+</a>
+
+
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#navbarPrincipal"
+                    aria-controls="navbarPrincipal" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarPrincipal">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#servicios">Servicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#planes">Planes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#galeria">Galería</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<section id="inicio" class="bg-dark text-light">
+  <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="6000">
+    <!-- Indicadores -->
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"
+              aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"
+              aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"
+              aria-label="Slide 3"></button>
+    </div>
+
+    <div class="carousel-inner">
+
+      <div class="carousel-item active hero-slide hero-slide-1">
+        <div class="overlay-oscuro"></div>
+        <div class="container h-100">
+          <div class="row h-100 align-items-center">
+            <div class="col-lg-6">
+              <h1 class="display-4 fw-bold">Construí fuerza real</h1>
+              <p class="lead">
+                Entrenamientos de musculación pensados para progresar en fuerza,
+                técnica y volumen muscular de forma segura y sostenible.
+              </p>
+              <a href="#planes" class="btn btn-primary btn-lg me-2 mb-2 mb-sm-0">Ver planes</a>
+              <a href="#contacto" class="btn btn-outline-light btn-lg">Quiero asesoría</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-item hero-slide hero-slide-2">
+        <div class="overlay-oscuro"></div>
+        <div class="container h-100">
+          <div class="row h-100 align-items-center justify-content-end">
+            <div class="col-lg-5 text-lg-end">
+              <h2 class="display-5 fw-semibold">Rutinas personalizadas</h2>
+              <p class="lead">
+                Diseñamos tu rutina según tu experiencia, objetivos y tiempo disponible.
+                Nada de plantillas genéricas.
+              </p>
+              <a href="#servicios" class="btn btn-light btn-lg">Ver servicios</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-item hero-slide hero-slide-3">
+        <div class="overlay-oscuro"></div>
+        <div class="container h-100">
+          <div class="row h-100 align-items-center">
+            <div class="col-lg-6">
+              <h2 class="display-5 fw-semibold">Seguimiento y progreso</h2>
+              <p class="lead">
+                Registramos cargas, repeticiones y volumen semanal para asegurarnos
+                de que cada fase de tu entrenamiento tenga un propósito claro.
+              </p>
+              <a href="#contacto" class="btn btn-primary btn-lg">Empezar ahora</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <button class="carousel-control-prev" type="button"
+            data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button"
+            data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Siguiente</span>
+    </button>
+  </div>
+</section>
+
+<main>
+
+        <section id="servicios" class="py-5">
+  <div class="container text-center mb-4">
+    <h2 class="mb-3">Servicios de entrenamiento</h2>
+    <p class="lead mb-2">
+      Programas de musculación diseñados para mejorar fuerza, técnica, hipertrofia y salud general de manera segura.
+    </p>
+    <p class="text-muted">
+      Cada servicio se adapta a tu nivel y experiencia. Podés elegir uno solo o combinarlos según tus objetivos del momento.
+    </p>
+  </div>
+
+  <div class="container">
+    <div class="row g-4">
+
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 p-3 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Fuerza básica</h5>
+            <h6 class="card-subtitle mb-2 text-muted">Sentadilla, press y peso muerto</h6>
+            <p>
+              Aprendé la técnica correcta de los ejercicios básicos para ganar fuerza global y proteger tus articulaciones.
+            </p>
+            <span class="badge bg-primary">Nivel inicial</span>
+
+            <p class="small text-muted mt-2">
+              Ideal para quienes recién comienzan o quieren reforzar la técnica antes de avanzar a niveles más exigentes.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 p-3 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Hipertrofia inteligente</h5>
+            <h6 class="card-subtitle mb-2 text-muted">Volumen y definición</h6>
+            <p>
+              Rutinas divididas por grupos musculares, con control de series efectivas y volumen semanal para optimizar el crecimiento.
+            </p>
+            <span class="badge bg-success">Ganancia muscular</span>
+
+            <p class="small text-muted mt-2">
+              Recomendado si buscás aumentar masa muscular de forma progresiva, con control del volumen y buena ejecución.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 p-3 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Técnica y prevención</h5>
+            <h6 class="card-subtitle mb-2 text-muted">Ejecución segura</h6>
+            <p>
+              Corrección de técnica, rangos de movimiento y progresiones para entrenar pesado sin descuidar tu salud.
+            </p>
+            <span class="badge bg-warning text-dark">Postura</span>
+
+            <p class="small text-muted mt-2">
+              Enfocado en mejorar rangos de movimiento, corregir hábitos posturales y prevenir lesiones comunes.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 p-3 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Asesoría integral</h5>
+            <h6 class="card-subtitle mb-2 text-muted">Entrenamiento y hábitos</h6>
+            <p>
+              Acompañamiento en organización de entrenos, descanso y hábitos diarios para que el gimnasio se adapte a tu vida real.
+            </p>
+            <span class="badge bg-info text-dark">Online / presencial</span>
+
+            <p class="small text-muted mt-2">
+              Perfecto si tenés poco tiempo y necesitás organización semanal, ajustes personalizados y acompañamiento constante.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+   <section id="planes" class="py-5 bg-light">
+  <div class="container">
+
+    <div class="text-center mb-4">
+      <h2 class="mb-3">Planes de entrenamiento</h2>
+      <p class="lead mb-2">
+        Elegí el plan según tu experiencia, objetivo principal y la cantidad de días que podés entrenar por semana.
+      </p>
+      <p class="text-muted">
+        Todos los planes incluyen calentamiento sugerido, ejercicios principales, accesorios y recomendaciones
+        básicas de descanso entre series. Si no estás seguro de cuál elegir, podés empezar con el más simple
+        y luego pasar a uno más exigente.
+      </p>
+    </div>
+
+    <div class="row g-4 mb-4">
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Plan Fuerza 3x</h5>
+            <h6 class="card-subtitle mb-2 text-muted">3 días por semana · Nivel inicial / intermedio</h6>
+            <p class="card-text">
+              Enfoque en sentadilla, press banca y peso muerto. Progresión simple de cargas para mejorar marcas
+              sin descuidar la técnica.
+            </p>
+            <ul class="small text-muted mb-3">
+              <li>Ideal si querés ganar fuerza general.</li>
+              <li>Duración sugerida: 8 a 12 semanas.</li>
+              <li>Sesiones de 60–75 minutos.</li>
+            </ul>
+            <span class="badge bg-primary">Objetivo: fuerza</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Plan Hipertrofia 4x</h5>
+            <h6 class="card-subtitle mb-2 text-muted">4 días por semana · Nivel intermedio</h6>
+            <p class="card-text">
+              Rutina dividida por grupos musculares, con control del volumen semanal y series efectivas
+              para maximizar el crecimiento muscular.
+            </p>
+            <ul class="small text-muted mb-3">
+              <li>Recomendado si ya tenés base de fuerza.</li>
+              <li>Incluye trabajo de torso y pierna equilibrado.</li>
+              <li>Sesiones de 70–80 minutos.</li>
+            </ul>
+            <span class="badge bg-success">Objetivo: masa muscular</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Plan Full Body Express</h5>
+            <h6 class="card-subtitle mb-2 text-muted">2–3 días por semana · Poco tiempo disponible</h6>
+            <p class="card-text">
+              Entrenamientos de cuerpo completo en cada sesión, pensados para quienes tienen horarios ajustados
+              pero quieren progresar igual.
+            </p>
+            <ul class="small text-muted mb-3">
+              <li>Ejercicios compuestos que “rinden” más por tiempo.</li>
+              <li>Opción ideal si estudiás, trabajás o hacés otros deportes.</li>
+              <li>Sesiones de 50–65 minutos.</li>
+            </ul>
+            <span class="badge bg-info text-dark">Objetivo: eficiencia</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="alert alert-secondary small mb-0" role="alert">
+      <strong>Tip:</strong> podés comenzar con el <em>Plan Fuerza 3x</em> para construir una base sólida
+      y luego pasar al <em>Plan Hipertrofia 4x</em> si tu objetivo principal es la estética muscular.
+      Si tenés muy poco tiempo, el <em>Full Body Express</em> es la mejor opción para mantener constancia.
+    </div>
+
+  </div>
+</section>
+
+   
+<section id="galeria" class="py-5">
+  <div class="container">
+
+    <div class="text-center mb-4">
+      <h2 class="mb-3">Galería y ejemplo de rutina</h2>
+      <p class="lead mb-2">
+        Algunos de los ejercicios básicos que usamos en la mayoría de los planes de musculación.
+      </p>
+      <p class="text-muted">
+        La sentadilla, el press banca, el peso muerto y el remo con barra son movimientos que permiten
+        trabajar grandes grupos musculares, mejorar la fuerza general y optimizar el tiempo en el gimnasio.
+      </p>
+    </div>
+
+
+    <div class="row g-4 align-items-center">
+
+     
+      <div class="col-lg-6">
+        <div class="row g-3">
+
+     
+          <div class="col-6">
+            <figure class="mb-0 text-center">
+              <img src="img/sentadilla.jpg"
+                   alt="Ejercicio de sentadilla con barra"
+                   class="img-fluid rounded shadow-sm"
+                   loading="lazy">
+              <figcaption class="mt-2 small text-light">
+                Sentadilla con barra
+              </figcaption>
+            </figure>
+          </div>
+
+       
+          <div class="col-6">
+            <figure class="mb-0 text-center">
+              <img src="img/peso-muerto.jpg"
+                   alt="Ejercicio de peso muerto"
+                   class="img-fluid rounded shadow-sm"
+                   loading="lazy">
+              <figcaption class="mt-2 small text-light">
+                Peso muerto
+              </figcaption>
+            </figure>
+          </div>
+
+      
+          <div class="col-6">
+            <figure class="mb-0 text-center">
+              <img src="img/remo-con-barra.jpg"
+                   alt="Ejercicio de remo con barra"
+                   class="img-fluid rounded shadow-sm"
+                   loading="lazy">
+              <figcaption class="mt-2 small text-light">
+                Remo con barra
+              </figcaption>
+            </figure>
+          </div>
+
+          
+          <div class="col-6">
+            <figure class="mb-0 text-center">
+              <img src="img/press-banca.jpg"
+                   alt="Ejercicio de press banca"
+                   class="img-fluid rounded shadow-sm"
+                   loading="lazy">
+              <figcaption class="mt-2 small text-light">
+                Press banca
+              </figcaption>
+            </figure>
+          </div>
+
+        </div>
+      </div>
+
+     
+      <div class="col-lg-6">
+        <div class="ratio ratio-16x9 mb-3 shadow-sm">
+          <iframe
+            src="https://www.youtube.com/embed/1u9Ms_81zHs?rel=0&modestbranding=1"
+            title="Ejemplo de rutina de musculación"
+            loading="lazy"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <p class="mb-2">
+          En este ejemplo de rutina se combinan los ejercicios básicos de Gluteos, especialmente si sos principiante. La idea es que cada sesión tenga una estructura clara: calentamiento, parte principal
+          y cierre.
+        </p>
+        <p class="text-muted mb-0">
+          El objetivo es mostrar cómo se organizan las series, repeticiones y descansos dentro de un entrenamiento
+          real, manteniendo un equilibrio entre fuerza, técnica y volumen.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="contacto" class="py-5 bg-dark text-light">
+  <div class="container">
+    <div class="row g-4">
+
+   
+      <div class="col-lg-6">
+        <h2 class="mb-3">Hablemos de tus objetivos</h2>
+        <p class="lead mb-2">
+          Contame dónde estás hoy y qué te gustaría lograr con la musculación.
+          Con esa información puedo recomendarte el plan ideal para vos.
+        </p>
+        <p class="text-muted">
+          Respondemos todas las consultas en menos de 24 horas.
+          Si preferís, también podés pedir una llamada rápida para orientarte mejor.
+        </p>
+      </div>
+
+  
+      <div class="col-lg-6">
+        <form id="form-contacto" action="#" method="POST" class="p-4 rounded shadow-sm bg-secondary">
+
+          <div class="mb-3">
+            <label for="nombre" class="form-label">Nombre</label>
+            <input type="text" class="form-control" id="nombre" name="nombre" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="apellido" class="form-label">Apellido</label>
+            <input type="text" class="form-control" id="apellido" name="apellido" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="email" class="form-label">Correo electrónico</label>
+            <input type="email" class="form-control" id="email" name="email" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="objetivo" class="form-label">¿Cuál es tu objetivo principal?</label>
+            <select class="form-select" id="objetivo" name="objetivo">
+              <option selected disabled value="">Elegí una opción...</option>
+              <option>Ganar masa muscular</option>
+              <option>Mejorar fuerza</option>
+              <option>Tonificar / definir</option>
+              <option>Entrenar salud / bienestar</option>
+              <option>No estoy seguro</option>
+            </select>
+          </div>
+
+          <div class="mb-3">
+            <label for="comentario" class="form-label">Comentario</label>
+            <textarea class="form-control" id="comentario" name="comentario" rows="4"
+                      placeholder="Ej: vengo de una lesión, quiero empezar pero no sé cómo, etc."
+                      required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary w-100 btn-lg">
+            Enviar consulta
+          </button>
+
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="modal fade" id="contactoModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      
+      <div class="modal-header">
+        <h5 class="modal-title">Consulta enviada</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+
+      <div class="modal-body">
+        Tu consulta ya se ha enviado. En breve nos contactaremos con vos.
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
+          Aceptar
+        </button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+</main> 
+
+
+<footer class="bg-black text-light pt-4 pb-3">
+  <div class="container">
+    <div class="row gy-3 align-items-center">
+
+    
+      <div class="col-md-4">
+        <div class="d-flex align-items-center mb-2">
+       <img src="img/logo-isotipo.svg" alt="MuscleFit" height="22" class="me-2">
+
+          <span class="fw-bold text-uppercase">MuscleFit</span>
+        </div>
+        <p class="small mb-0">
+          Planes de musculación y asesoría personalizada para progresar
+          en fuerza, técnica y estética de forma segura.
+        </p>
+      </div>
+
+      <div class="col-md-4 text-md-center">
+        <p class="small mb-1">
+          Interacción con Dispositivos Móviles · TP2 One Page Bootstrap
+        </p>
+        <p class="small mb-0">
+          Kiara Quimey Alegre Alvarado ·DW2NBV · Año 2025
+        </p>
+      </div>
+
+    
+      <div class="col-md-4 text-md-end">
+        <p class="small mb-1">
+          <i class="bi bi-geo-alt me-1"></i> Buenos Aires, Argentina
+        </p>
+        <div class="d-flex justify-content-md-end gap-3 flex-wrap">
+
+          <a href="https://www.instagram.com" target="_blank"
+             class="text-light text-decoration-none small">
+            <i class="bi bi-instagram me-1"></i>@muscle_fit
+          </a>
+
+          <a href="mailto:contacto@musclefit.com"
+             class="text-light text-decoration-none small">
+            <i class="bi bi-envelope me-1"></i>contacto@musclefit.com
+          </a>
+
+          <a href="https://www.youtube.com" target="_blank"
+             class="text-light text-decoration-none small">
+            <i class="bi bi-youtube me-1"></i>Canal MuscleFit
+          </a>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+<script
+  src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+  integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+  crossorigin="anonymous"
+></script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  const form = document.getElementById('form-contacto');
+  if (form) {
+    form.addEventListener('submit', function (event) {
+      event.preventDefault(); // evita recarga real
+
+      const modalElement = document.getElementById('contactoModal');
+      const modal = new bootstrap.Modal(modalElement);
+      modal.show();
+
+      form.reset();
+    });
+  }
+
+
+  const navbar = document.querySelector('nav.navbar');
+  function handleNavbarShadow() {
+    if (!navbar) return;
+    if (window.scrollY > 10) {
+      navbar.classList.add('navbar-scrolled');
+    } else {
+      navbar.classList.remove('navbar-scrolled');
+    }
+  }
+  handleNavbarShadow();
+  window.addEventListener('scroll', handleNavbarShadow);
+
+
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+
+  function setActiveLink() {
+    let currentId = 'inicio';
+    const offset = 140; 
+
+    sections.forEach((section) => {
+      const top = section.offsetTop - offset;
+      if (window.scrollY >= top) {
+        currentId = section.id;
+      }
+    });
+
+    navLinks.forEach((link) => {
+      const href = link.getAttribute('href');
+      const isActive = href === '#' + currentId;
+      link.classList.toggle('active', isActive);
+    });
+  }
+
+  setActiveLink();
+  window.addEventListener('scroll', setActiveLink);
+});
+</script>
+
+
+</body>
+</html>

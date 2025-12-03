@@ -1,0 +1,21 @@
+<svg width="320" height="80" viewBox="0 0 320 80" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Definición del degradado -->
+  <defs>
+    <linearGradient id="gradMF" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d6efd"></stop>
+      <stop offset="100%" stop-color="#ff6b00"></stop>
+    </linearGradient>
+  </defs>
+
+  <!-- Hexágono -->
+  <path d="M20 10 Q15 10 12 15 L2 35 Q0 40 2 45 L12 65 Q15 70 20 70 H60 Q65 70 68 65 L78 45 Q80 40 78 35 L68 15 Q65 10 60 10 Z" fill="url(#gradMF)"></path>
+
+  <!-- M interna -->
+  <path d="M28 58 L28 22 L40 42 L44 42 L56 22 L56 58" stroke="white" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>
+
+  <!-- Texto MUSCLEFIT -->
+  <text x="95" y="52" font-family="Montserrat, sans-serif" font-size="34" font-weight="700" fill="#ffffff" letter-spacing="1">
+    MUSCLEFIT
+  </text>
+</svg>

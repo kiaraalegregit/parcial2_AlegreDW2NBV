@@ -1,0 +1,15 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Degradado -->
+  <defs>
+    <linearGradient id="gradMF" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d6efd"></stop>
+      <stop offset="100%" stop-color="#ff6b00"></stop>
+    </linearGradient>
+  </defs>
+
+  <!-- Hexágono redondeado -->
+  <path d="M60 20 Q50 20 44 30 L20 80 Q15 90 20 100 L44 150 Q50 160 60 160 H140 Q150 160 156 150 L180 100 Q185 90 180 80 L156 30 Q150 20 140 20 Z" fill="url(#gradMF)"></path>
+
+  <!-- M geométrica -->
+  <path d="M70 135 L70 65 L95 105 L105 105 L130 65 L130 135" stroke="white" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>
+</svg>
